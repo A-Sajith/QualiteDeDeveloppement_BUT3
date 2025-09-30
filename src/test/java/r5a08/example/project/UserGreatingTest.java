@@ -1,8 +1,9 @@
 package r5a08.example.project;
+
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
-public class UserGreatingTest {
+public class userGreatingTest {
     @Test
     public void when_titi_provied_should_return_correct_gretting() {
         //Arrange
@@ -11,10 +12,10 @@ public class UserGreatingTest {
         //Act
 
         String expected = "Bonjour titi";
-        String actual = UserGreating.formatGreating("titi");
+        String actual = userGreating.formatGreating("titi");
 
         //Assert
-        Assertions.assertEquals(actual, expected);
+        Assertions.assertEquals(expected, actual);
 
     }
 
@@ -26,10 +27,10 @@ public class UserGreatingTest {
         //Act
 
         String expected = "Bonjour toto";
-        String actual = UserGreating.formatGreating("toto");
+        String actual = userGreating.formatGreating("toto");
 
         //Assert
-        Assertions.assertEquals(actual, expected);
+        Assertions.assertEquals(expected, actual);
 
     }
 
@@ -39,10 +40,10 @@ public class UserGreatingTest {
         //Arrange
         //Act
         String expected = "Bonjour toto";
-        String actual = UserGreating.formatGreating("");
+        String actual = userGreating.formatGreating("");
 
         //Assert
-        Assertions.assertEquals(actual, expected);
+        Assertions.assertEquals(expected, actual);
     }
 
     @Test
@@ -51,10 +52,10 @@ public class UserGreatingTest {
         //Arrange
         //Act
         String expected = "Bonjour 12345678911";
-        String actual = UserGreating.formatGreating("12345678911");
+        String actual = userGreating.formatGreating("12345678911");
 
         //Assert
-        Assertions.assertEquals(actual, expected);
+        Assertions.assertEquals(expected, actual);
     }
 
     @Test
@@ -65,9 +66,10 @@ public class UserGreatingTest {
 
         //Act
         String expected = "Bonjour sajith";
-        String actual = UserGreating.formatGreating("sajith");
+        String actual = userGreating.formatGreating("sajith");
 
         //Assert
-        Assertions.assertEquals(actual, expected);
+        Assertions.assertEquals(expected, actual);
     }
 }
+

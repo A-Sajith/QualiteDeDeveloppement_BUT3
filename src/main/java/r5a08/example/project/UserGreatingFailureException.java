@@ -1,6 +1,7 @@
 package r5a08.example.project;
 
-public class UserGreatingFailureException extends RuntimeException {
-    public UserGreatingFailureException(String s) {
+public class UserGreetingFailureException extends RuntimeException {
+    public UserGreetingFailureException(String message) {
+        super(message);
     }
 }
